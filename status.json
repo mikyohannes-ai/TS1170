@@ -1,0 +1,7 @@
+{
+  "app": "ts1170-5-hazard-tool",
+  "enabled": true,
+  "valid_until": "2027-12-31",
+  "min_version": "2.7.1",
+  "message": ""
+}
